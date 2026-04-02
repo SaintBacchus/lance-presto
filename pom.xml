@@ -48,8 +48,8 @@
         <dep.guice.version>5.1.0</dep.guice.version>
         <dep.guava.version>31.1-jre</dep.guava.version>
         <dep.jackson.version>2.15.2</dep.jackson.version>
-        <dep.testng.version>7.5</dep.testng.version>
-        <dep.assertj.version>3.24.2</dep.assertj.version>
+        <dep.testng.version>7.7.0</dep.testng.version>
+        <dep.assertj.version>3.27.7</dep.assertj.version>
     </properties>
 
     <dependencies>
